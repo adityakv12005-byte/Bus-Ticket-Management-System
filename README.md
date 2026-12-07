@@ -2,7 +2,7 @@
 
 #images
 
-[bus ticket management](https://github.com/adityakv12005-byte/Bus-Ticket-Management-System/blob/main/bus%20ticket%20management.png)
+![bus ticket management](https://github.com/adityakv12005-byte/Bus-Ticket-Management-System/blob/main/bus%20ticket%20management.png)
 
 [booking ticket](https://github.com/adityakv12005-byte/Bus-Ticket-Management-System/blob/main/booking%20ticket.png)
 
